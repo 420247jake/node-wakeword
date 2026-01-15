@@ -1,0 +1,53 @@
+{
+  "name": "node-wakeword",
+  "version": "1.0.0",
+  "description": "Node.js wake word detection using openWakeWord ONNX models - no API keys, 100% local, offline voice activation",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/demo.js",
+    "test": "node src/test.js",
+    "download-models": "node scripts/download-models.js"
+  },
+  "keywords": [
+    "wake-word",
+    "wakeword",
+    "voice-activation",
+    "speech-recognition",
+    "onnx",
+    "openwakeword",
+    "hey-jarvis",
+    "voice-assistant",
+    "offline",
+    "local",
+    "no-api-key",
+    "vad",
+    "voice-activity-detection"
+  ],
+  "author": "Jake",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/node-wakeword.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/node-wakeword/issues"
+  },
+  "homepage": "https://github.com/yourusername/node-wakeword#readme",
+  "dependencies": {
+    "onnxruntime-node": "^1.16.0"
+  },
+  "devDependencies": {},
+  "optionalDependencies": {
+    "node-record-lpcm16": "^1.0.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "src/",
+    "scripts/",
+    "README.md",
+    "LICENSE"
+  ]
+}
